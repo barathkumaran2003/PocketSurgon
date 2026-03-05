@@ -2,7 +2,6 @@ import { Ionicons } from '@expo/vector-icons';
 import { Link, Stack } from 'expo-router';
 import React from 'react';
 import {
-    Linking,
     ScrollView,
     StyleSheet,
     Text,
@@ -23,13 +22,6 @@ const COLORS = {
 const APP_VERSION = '1.0.0'; // Should match app.json
 
 export default function AboutScreen() {
-    const openLink = async (url: string) => {
-        const supported = await Linking.canOpenURL(url);
-        if (supported) {
-            await Linking.openURL(url);
-        }
-    };
-
     return (
         <View style={styles.container}>
             <Stack.Screen options={{
@@ -56,12 +48,12 @@ export default function AboutScreen() {
                             <Text style={styles.bold}>Effective Date:</Text> December 30, 2025
                         </Text>
                         <Text style={styles.text}>
-                            PocketSurgeon ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how our mobile application collects, uses, and discloses your information.
+                            PocketSurgeon (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) is committed to protecting your privacy. This Privacy Policy explains how our mobile application collects, uses, and discloses your information.
                         </Text>
 
                         <Text style={styles.subTitle}>1. Information Collection</Text>
                         <Text style={styles.text}>
-                            We define "Personal Information" as information that identifies you as an individual. PocketSurgeon does NOT collect, store, or transmit any Personal Information.
+                            We define &quot;Personal Information&quot; as information that identifies you as an individual. PocketSurgeon does NOT collect, store, or transmit any Personal Information.
                         </Text>
 
                         <Text style={styles.subTitle}>2. Data Usage</Text>
@@ -76,7 +68,7 @@ export default function AboutScreen() {
 
                         <Text style={styles.subTitle}>4. Contact Us</Text>
                         <Text style={styles.text}>
-                            If you have any questions about this Privacy Policy or need support, please contact us at: pocketsurgoen@gmail.com
+                            If you have any questions about this Privacy Policy or need support, please contact us at: pocketsurgeon@gmail.com
                         </Text>
                     </View>
                 </View>
@@ -210,32 +202,6 @@ const styles = StyleSheet.create({
         color: COLORS.textSecondary,
         lineHeight: 22,
     },
-    linkCard: {
-        backgroundColor: COLORS.card,
-        flexDirection: 'row',
-        alignItems: 'center',
-        padding: 16,
-        borderRadius: 12,
-        shadowColor: '#000',
-        shadowOffset: { width: 0, height: 2 },
-        shadowOpacity: 0.05,
-        shadowRadius: 8,
-        elevation: 2,
-    },
-    linkContent: {
-        flex: 1,
-        marginLeft: 16,
-    },
-    linkTitle: {
-        fontSize: 16,
-        fontWeight: '600',
-        color: COLORS.text,
-    },
-    linkUrl: {
-        fontSize: 14,
-        color: COLORS.primary,
-        marginTop: 2,
-    },
     backButton: {
         flexDirection: 'row',
         alignItems: 'center',
@@ -252,3 +218,5 @@ const styles = StyleSheet.create({
         marginLeft: 8,
     },
 });
+
+

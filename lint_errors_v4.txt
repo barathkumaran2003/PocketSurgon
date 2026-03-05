@@ -1,0 +1,12 @@
+﻿
+E:\Freelancer\Applications\PocketSurgeon\app\(tabs)\_layout.tsx
+  45:6  warning  React Hook useEffect has a missing dependency: 'fadeAnim'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+E:\Freelancer\Applications\PocketSurgeon\app\VideoPlayer.tsx
+  14:9  warning  'width' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+E:\Freelancer\Applications\PocketSurgeon\app\tooth-details\[slug].tsx
+  19:9  warning  'width' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Γ£û 3 problems (0 errors, 3 warnings)
+

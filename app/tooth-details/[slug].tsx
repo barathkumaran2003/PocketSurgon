@@ -1,9 +1,7 @@
-// app/tooth-details/[slug].tsx
 import { Ionicons } from '@expo/vector-icons';
 import { Link, Stack, useLocalSearchParams } from 'expo-router';
-import React, { useState } from 'react';
+import { useState } from 'react';
 import {
-  Dimensions,
   Image,
   ImageSourcePropType,
   Modal,
@@ -15,8 +13,6 @@ import {
   View
 } from 'react-native';
 import VideoPlayer from '../VideoPlayer';
-
-const { width } = Dimensions.get('window');
 
 const COLORS = {
   primary: '#2563EB',
@@ -44,7 +40,7 @@ const teethData = {
       "Upper straight incisor forceps (narrow beaks)"
     ],
     motion: "Rotational motion",
-    videoUrl: "https://drive.google.com/file/d/1OMLSWV6rsMyNYmtzSVHSEzeP2etRO_mN/view?usp=sharing"
+    videoUrl: "https://drive.google.com/file/d/17YUuTwLpMX8ZIFlIqYtCX2V-SefCnr_H/view?usp=sharing"
   },
   'maxillary-canine': {
     name: "Maxillary Canine",
@@ -58,7 +54,7 @@ const teethData = {
       "Upper canine forceps (curved, strong beaks)"
     ],
     motion: "Rotational motion",
-    videoUrl: "https://drive.google.com/file/d/1xPvHXA1RMboidtAZji2BDdIqKu4Zi3nA/view?usp=sharing"
+    videoUrl: "https://drive.google.com/file/d/16UcuGL5r1ndSjg2ieP79BaeufRvH3NMy/view?usp=sharing"
   },
   'maxillary-premolar': {
     name: "Maxillary Premolar",
@@ -72,7 +68,7 @@ const teethData = {
       "Upper premolar forceps (universal upper forceps)"
     ],
     motion: "Rotational motion",
-    videoUrl: "https://drive.google.com/file/d/1wUVoo4DYvsuo4U3qmyDzROOdtlAaTAoe/view?usp=sharing"
+    videoUrl: "https://drive.google.com/file/d/1j2fH-TNCvgrgGontjKUnc1Www02ciAZI/view?usp=sharing"
   },
   'maxillary-molar': {
     name: "Maxillary Molar",
@@ -87,7 +83,7 @@ const teethData = {
       "Left maxillary molar forceps (anatomical beak differentiation)"
     ],
     motion: "Bucco-Palatal movement",
-    videoUrl: "https://drive.google.com/file/d/1MqAwsSiHIj6b_omBzRBc4Q-43osPclJs/view?usp=sharing"
+    videoUrl: "https://drive.google.com/file/d/1ECXwqfDPyQJ4V7iZh5cEW5Xie36lWBT-/view?usp=sharing"
   },
 
   // MANDIBULAR TEETH
@@ -103,7 +99,7 @@ const teethData = {
       "Lower incisor forceps (thin, narrow beak)"
     ],
     motion: "Rotational motion",
-    videoUrl: "https://drive.google.com/file/d/1Do1qMWuQUXPJXJian-dxti4iLVCikJc2/view?usp=sharing"
+    videoUrl: "https://drive.google.com/file/d/1PJX1AjrTGCmJqeOtHl7FSgCACTe8qONK/view?usp=sharing"
   },
   'mandibular-canine': {
     name: "Mandibular Canine",
@@ -117,7 +113,7 @@ const teethData = {
       "Lower canine forceps (curved beaks)"
     ],
     motion: "Rotational motion",
-    videoUrl: "https://drive.google.com/file/d/1Vd-eW5yR2GlEnf7ZjpwA1JR_EzVugCmt/view?usp=sharing"
+    videoUrl: "https://drive.google.com/file/d/1Y7Pp66AsRTsoKQkIVt8hsCAO0VU9WEDl/view?usp=sharing"
   },
   'mandibular-premolar': {
     name: "Mandibular Premolar",
@@ -131,7 +127,7 @@ const teethData = {
       "Lower premolar forceps (slightly curved, narrow beak)"
     ],
     motion: "Rotational motion",
-    videoUrl: "https://drive.google.com/file/d/1F7rTXFFZlU7I14M4HPYJ7HQvY5sGLHSq/view?usp=sharing"
+    videoUrl: "https://drive.google.com/file/d/12F-L-IXaf6Q5HvpXdSDvdFRkP1pd80ak/view?usp=sharing"
   },
   'mandibular-molar': {
     name: "Mandibular Molar",
@@ -145,7 +141,7 @@ const teethData = {
       "Lower molar forceps (anatomical beaks for bifurcation)"
     ],
     motion: "Buccal Traction Movement",
-    videoUrl: "https://drive.google.com/file/d/1Cxg2qBW1RGBjQmTXMRTY24_UlaL5D6sn/view?usp=sharing"
+    videoUrl: "https://drive.google.com/file/d/1ooZL7dm3lSk2nfBVoDespW_z29Nhe7B5/view?usp=sharing"
   }
 };
 
@@ -674,9 +670,9 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   motionValue: {
-    // fontSize: 24,openVideo 
-    // fontWeight: 'bold',
-    // color: COLORS.primary,
+    fontSize: 24,
+    fontWeight: 'bold',
+    color: COLORS.primary,
   },
   videoButton: {
     flexDirection: 'row',

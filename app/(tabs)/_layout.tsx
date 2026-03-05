@@ -42,7 +42,7 @@ export default function TabLayout() {
       await SplashScreen.hideAsync();
       setShowSplash(false);
     });
-  }, []);
+  }, [fadeAnim]);
 
   // ⭐ SPLASH SCREEN UI - Only show on first load
   if (showSplash) {
@@ -75,10 +75,10 @@ export default function TabLayout() {
         options={{
           title: 'Home',
           tabBarIcon: ({ color, focused }) => (
-            <Ionicons 
-              name={focused ? 'home' : 'home-outline'} 
-              size={24} 
-              color={color} 
+            <Ionicons
+              name={focused ? 'home' : 'home-outline'}
+              size={24}
+              color={color}
             />
           ),
         }}

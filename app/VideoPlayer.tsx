@@ -1,17 +1,15 @@
 // app/components/VideoPlayer.tsx
 import { Ionicons } from '@expo/vector-icons';
-import { AVPlaybackStatus, ResizeMode, Video } from 'expo-av';
-import React, { useRef, useState } from 'react';
+import { useVideoPlayer, VideoView } from 'expo-video';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import {
-    ActivityIndicator,
-    Dimensions,
-    StyleSheet,
-    Text,
-    TouchableOpacity,
-    View
+  ActivityIndicator,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View
 } from 'react-native';
 
-const { width } = Dimensions.get('window');
 const COLORS = {
   primary: '#2563EB',
   secondary: '#7C3AED',
@@ -24,54 +22,119 @@ const COLORS = {
   black: '#000000',
 };
 
+// Convert Google Drive URL to direct download URL
+const getDirectUrl = (driveUrl: string): string => {
+  if (!driveUrl) return '';
+
+  if (driveUrl.includes('drive.google.com')) {
+    let id = '';
+    const match1 = driveUrl.match(/\/d\/([a-zA-Z0-9_-]+)/);
+    if (match1 && match1[1]) {
+      id = match1[1];
+    } else {
+      const match2 = driveUrl.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+      if (match2 && match2[1]) {
+        id = match2[1];
+      }
+    }
+
+    if (id) {
+      // Using export=media is often more reliable for streaming than export=download
+      return `https://drive.google.com/uc?export=media&id=${id}`;
+    }
+  }
+
+  return driveUrl;
+};
+
 interface VideoPlayerProps {
   url: string;
   title?: string;
   description?: string;
-  thumbnailUrl?: string;
+  thumbnailUrl?: string; // Future use
   autoPlay?: boolean;
   showControls?: boolean;
   height?: number;
 }
 
-export default function VideoPlayer({ 
-  url, 
-  title, 
-  description, 
-  thumbnailUrl,
+export default function VideoPlayer({
+  url,
+  title,
+  description,
   autoPlay = false,
   showControls = true,
-  height = 220 
+  height = 220
 }: VideoPlayerProps) {
-  const videoRef = useRef<Video>(null);
-  const [status, setStatus] = useState<AVPlaybackStatus>({} as AVPlaybackStatus);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
   const [isPlaying, setIsPlaying] = useState(autoPlay);
+  const [didJustFinish, setDidJustFinish] = useState(false);
 
-  // Convert Google Drive URL to direct download URL
-  const getDirectUrl = (driveUrl: string): string => {
-    if (!driveUrl) return '';
-    
-    // Handle different Google Drive URL formats
-    if (driveUrl.includes('drive.google.com')) {
-      // Format 1: https://drive.google.com/file/d/VIDEO_ID/view?usp=sharing
-      const match1 = driveUrl.match(/\/d\/([a-zA-Z0-9_-]+)/);
-      if (match1 && match1[1]) {
-        return `https://drive.google.com/uc?export=download&id=${match1[1]}`;
-      }
-      
-      // Format 2: https://drive.google.com/uc?id=VIDEO_ID&export=download
-      const match2 = driveUrl.match(/[?&]id=([a-zA-Z0-9_-]+)/);
-      if (match2 && match2[1]) {
-        return `https://drive.google.com/uc?export=download&id=${match2[1]}`;
-      }
+  const directUrl = useMemo(() => getDirectUrl(url), [url]);
+
+  const player = useVideoPlayer(directUrl, (p) => {
+    p.loop = false;
+    if (autoPlay) {
+      p.play();
     }
-    
-    return driveUrl;
-  };
+  });
 
-  const directUrl = getDirectUrl(url);
+  useEffect(() => {
+    const subscriptions = [
+      player.addListener('playingChange', (payload) => {
+        // Payload can be a boolean or an object depending on version
+        const newIsPlaying = typeof payload === 'boolean' ? payload : payload.isPlaying;
+        setIsPlaying(newIsPlaying);
+        if (newIsPlaying) setDidJustFinish(false);
+      }),
+      player.addListener('playToEnd', () => {
+        setDidJustFinish(true);
+        setIsPlaying(false);
+      }),
+      player.addListener('statusChange', (payload) => {
+        const { status, error: playerError } = payload;
+        if (status === 'loading') {
+          setLoading(true);
+          setError(false);
+        } else if (status === 'readyToPlay') {
+          setLoading(false);
+          setError(false);
+        } else if (status === 'error') {
+          setLoading(false);
+          setError(true);
+          if (playerError) {
+            console.error('Video Player Error:', playerError.message);
+            // Handle specific Google Drive HTML redirect error
+            if (playerError.message.includes('extractors') && url.includes('drive.google.com')) {
+              console.warn('Note: This error usually occurs with Google Drive files > 100MB (virus scan limit).');
+            }
+          }
+        }
+      })
+    ];
+
+    return () => {
+      subscriptions.forEach(s => s.remove());
+    };
+  }, [player]);
+
+  const handlePlayPause = useCallback(() => {
+    if (player.playing) {
+      player.pause();
+    } else {
+      if (didJustFinish) {
+        player.replay();
+      }
+      player.play();
+      setDidJustFinish(false);
+    }
+  }, [player, didJustFinish]);
+
+  const handleReplay = useCallback(() => {
+    player.replay();
+    player.play();
+    setDidJustFinish(false);
+  }, [player]);
 
   if (!directUrl || directUrl === '') {
     return (
@@ -79,28 +142,11 @@ export default function VideoPlayer({
         <View style={styles.errorContainer}>
           <Ionicons name="alert-circle" size={40} color="#DC2626" />
           <Text style={styles.errorText}>Video not available</Text>
-          <Text style={styles.errorSubtext}>This video is currently unavailable</Text>
+          <Text style={styles.errorSubtextProp}>This video is currently unavailable</Text>
         </View>
       </View>
     );
   }
-
-  const handlePlayPause = async () => {
-    if (status.isLoaded) {
-      if (status.isPlaying) {
-        await videoRef.current?.pauseAsync();
-        setIsPlaying(false);
-      } else {
-        await videoRef.current?.playAsync();
-        setIsPlaying(true);
-      }
-    }
-  };
-
-  const handleReplay = async () => {
-    await videoRef.current?.replayAsync();
-    setIsPlaying(true);
-  };
 
   return (
     <View style={styles.container}>
@@ -112,51 +158,38 @@ export default function VideoPlayer({
           )}
         </View>
       )}
-      
+
       <View style={[styles.videoWrapper, { height }]}>
-        <Video
-          ref={videoRef}
+        <VideoView
+          player={player}
           style={styles.video}
-          source={{ uri: directUrl }}
-          useNativeControls={showControls}
-          resizeMode={ResizeMode.CONTAIN}
-          onPlaybackStatusUpdate={(playbackStatus) => {
-            setStatus(playbackStatus);
-            setIsPlaying(playbackStatus.isPlaying || false);
+          nativeControls={showControls}
+          fullscreenOptions={{
+            enable: true,
           }}
-          onLoadStart={() => setLoading(true)}
-          onLoad={() => {
-            setLoading(false);
-            setError(false);
-          }}
-          onError={() => {
-            setError(true);
-            setLoading(false);
-          }}
-          shouldPlay={autoPlay}
-          isLooping={false}
-          isMuted={false}
-          volume={1.0}
-          posterSource={thumbnailUrl ? { uri: thumbnailUrl } : undefined}
+          contentFit="contain"
+          onFirstFrameRender={() => setLoading(false)}
         />
-        
+
         {/* Custom Play/Pause Button (shows when native controls are hidden) */}
-        {!showControls && status.isLoaded && !loading && !error && (
-          <TouchableOpacity 
+        {!showControls && !loading && !error && (
+          <TouchableOpacity
             style={styles.customControl}
             onPress={handlePlayPause}
             activeOpacity={0.7}
+            accessibilityLabel={isPlaying ? "Pause video" : "Play video"}
+            accessibilityRole="button"
           >
             <View style={styles.playButton}>
-              <Ionicons 
-                name={isPlaying ? "pause" : "play"} 
-                size={36} 
-                color={COLORS.white} 
+              <Ionicons
+                name={isPlaying ? "pause" : "play"}
+                size={36}
+                color={COLORS.white}
               />
             </View>
           </TouchableOpacity>
         )}
-        
+
         {/* Loading Overlay */}
         {loading && (
           <View style={styles.loadingOverlay}>
@@ -164,35 +197,40 @@ export default function VideoPlayer({
             <Text style={styles.loadingText}>Loading video...</Text>
           </View>
         )}
-        
+
         {/* Error Overlay */}
         {error && (
           <View style={styles.errorOverlay}>
-            <Ionicons name="wifi-off" size={40} color="#DC2626" />
+            <Ionicons name="cloud-offline" size={40} color="#DC2626" />
             <Text style={styles.errorText}>Failed to load video</Text>
             <Text style={styles.errorSubtext}>
               Please check your internet connection
             </Text>
-            <TouchableOpacity 
+            <TouchableOpacity
               style={styles.retryButton}
               onPress={() => {
                 setError(false);
                 setLoading(true);
-                videoRef.current?.replayAsync();
+                player.replay();
+                player.play();
               }}
+              accessibilityLabel="Retry loading video"
+              accessibilityRole="button"
             >
               <Ionicons name="refresh" size={20} color={COLORS.white} />
               <Text style={styles.retryText}>Retry</Text>
             </TouchableOpacity>
           </View>
         )}
-        
+
         {/* Replay Button when video ends */}
-        {status.isLoaded && status.didJustFinish && (
+        {didJustFinish && (
           <View style={styles.endOverlay}>
-            <TouchableOpacity 
+            <TouchableOpacity
               style={styles.replayButton}
               onPress={handleReplay}
+              accessibilityLabel="Replay video"
+              accessibilityRole="button"
             >
               <Ionicons name="reload" size={28} color={COLORS.white} />
               <Text style={styles.replayText}>Replay</Text>
@@ -200,32 +238,28 @@ export default function VideoPlayer({
           </View>
         )}
       </View>
-      
+
       {/* Video Info Footer */}
       <View style={styles.videoInfo}>
         <View style={styles.statsRow}>
           <View style={styles.stat}>
-            <Ionicons name="time-outline" size={14} color={COLORS.textSecondary} />
+            <Ionicons
+              name={loading ? "sync" : error ? "alert-circle" : "checkmark-circle"}
+              size={14}
+              color={loading ? COLORS.primary : error ? "#DC2626" : COLORS.accent}
+            />
             <Text style={styles.statText}>
-              {status.isLoaded ? formatTime(status.durationMillis || 0) : '--:--'}
+              {loading ? "Buffering..." : error ? "Error" : didJustFinish ? "Finished" : "Ready"}
             </Text>
           </View>
           <Text style={styles.videoNote}>
-            Tap for controls • Requires internet
+            {showControls ? "Native Controls" : "Tap to Play/Pause"} • {isPlaying ? "Playing" : "Paused"}
           </Text>
         </View>
       </View>
     </View>
   );
 }
-
-// Helper function to format time
-const formatTime = (milliseconds: number): string => {
-  const totalSeconds = Math.floor(milliseconds / 1000);
-  const minutes = Math.floor(totalSeconds / 60);
-  const seconds = totalSeconds % 60;
-  return `${minutes}:${seconds.toString().padStart(2, '0')}`;
-};
 
 const styles = StyleSheet.create({
   container: {
@@ -270,6 +304,7 @@ const styles = StyleSheet.create({
     bottom: 0,
     justifyContent: 'center',
     alignItems: 'center',
+    zIndex: 10,
   },
   playButton: {
     width: 70,
@@ -288,6 +323,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0, 0, 0, 0.8)',
     justifyContent: 'center',
     alignItems: 'center',
+    zIndex: 20,
   },
   loadingText: {
     color: COLORS.white,
@@ -304,6 +340,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     padding: 20,
+    zIndex: 30,
   },
   errorContainer: {
     flex: 1,
@@ -321,6 +358,12 @@ const styles = StyleSheet.create({
   },
   errorSubtext: {
     color: '#CBD5E1',
+    fontSize: 14,
+    marginTop: 8,
+    textAlign: 'center',
+  },
+  errorSubtextProp: {
+    color: COLORS.textSecondary,
     fontSize: 14,
     marginTop: 8,
     textAlign: 'center',
@@ -349,6 +392,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0, 0, 0, 0.7)',
     justifyContent: 'center',
     alignItems: 'center',
+    zIndex: 40,
   },
   replayButton: {
     flexDirection: 'row',

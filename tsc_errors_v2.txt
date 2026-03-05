@@ -1,0 +1,3 @@
+﻿app/VideoPlayer.tsx(125,41): error TS2339: Property 'isPlaying' does not exist on type 'AVPlaybackStatus'.
+  Property 'isPlaying' does not exist on type 'AVPlaybackStatusError'.
+app/VideoPlayer.tsx(171,23): error TS2322: Type '"wifi-off"' is not assignable to type '"filter" | "infinite" | "text" | "push" | "map" | "at" | "key" | "link" | "search" | "image" | "alert" | "checkbox" | "menu" | "radio" | "timer" | "scale" | "arrow-down" | "arrow-up" | ... 1339 more ... | undefined'.

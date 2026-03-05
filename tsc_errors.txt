@@ -1,0 +1,202 @@
+﻿node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(85,11): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(85,16): error TS1005: ')' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(85,24): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(86,21): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(86,28): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(88,20): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(88,59): error TS1128: Declaration or statement expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(90,10): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(93,13): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(93,18): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(93,75): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(94,15): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(94,20): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(94,43): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(95,21): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(95,25): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(95,36): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(95,44): error TS1005: ':' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(95,46): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(95,59): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(95,68): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(96,17): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(96,22): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(96,43): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(96,55): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(96,62): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(97,17): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(97,30): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(97,49): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(97,74): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(98,10): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(99,8): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(102,19): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(102,24): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(102,77): error TS1005: ':' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(104,15): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(104,28): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(105,17): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(105,22): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(105,42): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(105,54): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(105,72): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(106,17): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(106,30): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(107,18): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(107,25): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(107,31): error TS1434: Unexpected keyword or identifier.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(107,38): error TS1434: Unexpected keyword or identifier.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(107,45): error TS1434: Unexpected keyword or identifier.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(107,49): error TS1434: Unexpected keyword or identifier.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(107,59): error TS1434: Unexpected keyword or identifier.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(107,66): error TS1434: Unexpected keyword or identifier.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(107,88): error TS1003: Identifier expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(108,31): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(108,35): error TS1005: '(' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(108,44): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(108,58): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(108,61): error TS1005: ')' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(108,67): error TS1434: Unexpected keyword or identifier.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(109,11): error TS1003: Identifier expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(109,12): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(110,10): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(113,15): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(113,20): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(113,43): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(114,28): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(116,15): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(116,18): error TS1005: ')' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(116,25): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(117,15): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(117,28): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(118,15): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(118,24): error TS1136: Property assignment expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(118,27): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(118,68): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(119,33): error TS1005: ':' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(121,21): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(121,26): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(121,47): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(122,23): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(122,28): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(122,90): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(123,25): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(123,30): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(123,55): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(123,57): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(123,68): error TS1110: Type expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(124,18): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(125,23): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(125,36): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(126,25): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(126,30): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(126,54): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(126,61): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(126,69): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(127,25): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(127,38): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(128,31): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(128,35): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(128,51): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(128,59): error TS1005: ':' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(128,61): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(128,74): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(128,83): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(129,27): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(129,32): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(129,54): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(129,61): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(129,72): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(130,20): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(131,18): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(132,27): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(132,46): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(132,54): error TS1005: ':' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(132,56): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(132,69): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(132,81): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(132,88): error TS1136: Property assignment expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(132,108): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(133,16): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(135,21): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(135,34): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(135,59): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(135,73): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(137,21): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(137,34): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(138,23): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(138,28): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(138,53): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(138,61): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(138,70): error TS1110: Type expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(140,25): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(140,28): error TS1005: ')' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(140,37): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(140,50): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(141,31): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(141,35): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(141,55): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(141,63): error TS1005: ':' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(141,65): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(141,78): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(141,91): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(142,27): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(142,32): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(142,40): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(142,68): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(143,20): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(144,18): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(145,16): error TS1110: Type expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(148,30): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(149,26): error TS1136: Property assignment expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(149,29): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(149,70): error TS1128: Declaration or statement expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(150,15): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(151,27): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(151,31): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(151,39): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(151,47): error TS1005: ':' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(151,49): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(151,62): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(151,71): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(152,23): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(152,28): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(152,50): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(152,57): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(152,61): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(153,16): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(154,14): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(155,11): error TS1128: Declaration or statement expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(155,12): error TS1128: Declaration or statement expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(155,13): error TS1128: Declaration or statement expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(156,10): error TS1110: Type expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(159,15): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(159,19): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(159,24): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(160,29): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(160,34): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(160,95): error TS1109: Expression expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,23): error TS1005: '>' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,27): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,41): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,49): error TS1005: ':' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,51): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,64): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,72): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,79): error TS1136: Property assignment expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,97): error TS1128: Declaration or statement expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(161,99): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(162,19): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(162,32): error TS1005: ',' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(162,54): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(162,62): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(163,12): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(164,10): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(166,15): error TS1005: ';' expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(166,22): error TS1136: Property assignment expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(166,36): error TS1128: Declaration or statement expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(166,38): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(167,8): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(168,6): error TS1161: Unterminated regular expression literal.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(169,3): error TS1128: Declaration or statement expected.
+node_modules/react-native/Libraries/StyleSheet/StyleSheetTypes.d.ts(170,1): error TS1128: Declaration or statement expected.

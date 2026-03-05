@@ -3,11 +3,11 @@ import { Ionicons } from '@expo/vector-icons';
 import { Link, Stack } from 'expo-router';
 import React, { useState } from 'react';
 import {
-    ScrollView,
-    StyleSheet,
-    Text,
-    TouchableOpacity,
-    View
+  ScrollView,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View
 } from 'react-native';
 import VideoPlayer from './VideoPlayer';
 
@@ -40,7 +40,7 @@ const anestheticVideos = [
     id: 2,
     title: 'Superior Alveolar Nerve Blocks',
     description: 'MSA & PSA nerve block techniques',
-    videoUrl: 'https://drive.google.com/file/d/1u_pA-Wps-CDUNde0KwejsElKR48wjJNQ/view?usp=drive_web',
+    videoUrl: 'https://drive.google.com/file/d/1j_rSOOrKKNVTCXW9As3tOsgsEwFpN5wm/view?usp=sharing',
     duration: '5:15',
     techniques: [
       'Middle Superior Alveolar (MSA)',
@@ -111,21 +111,21 @@ export default function AnestheticVideosScreen() {
                     <Text style={styles.durationText}>{video.duration}</Text>
                   </View>
                 </View>
-                <Ionicons 
-                  name={expandedVideo === video.id ? "chevron-up" : "chevron-down"} 
-                  size={24} 
-                  color={COLORS.secondary} 
+                <Ionicons
+                  name={expandedVideo === video.id ? "chevron-up" : "chevron-down"}
+                  size={24}
+                  color={COLORS.secondary}
                 />
               </TouchableOpacity>
-              
+
               {expandedVideo === video.id && (
                 <View style={styles.expandedContent}>
-                  <VideoPlayer 
+                  <VideoPlayer
                     url={video.videoUrl}
                     height={200}
                     showControls={true}
                   />
-                  
+
                   <View style={styles.techniquesContainer}>
                     <Text style={styles.techniquesTitle}>Techniques Covered:</Text>
                     {video.techniques.map((technique, index) => (
@@ -147,7 +147,7 @@ export default function AnestheticVideosScreen() {
             <Text style={styles.backButtonText}>Back to Home</Text>
           </TouchableOpacity>
         </Link>
-        
+
         <View style={{ height: 30 }} />
       </ScrollView>
     </View>

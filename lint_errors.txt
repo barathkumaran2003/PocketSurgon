@@ -1,0 +1,23 @@
+﻿
+E:\Freelancer\Applications\PocketSurgeon\app\(tabs)\_layout.tsx
+  45:6  warning  React Hook useEffect has a missing dependency: 'fadeAnim'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+E:\Freelancer\Applications\PocketSurgeon\app\VideoPlayer.tsx
+  14:9  warning  'width' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+E:\Freelancer\Applications\PocketSurgeon\app\about.tsx
+  26:11  warning  'openLink' is assigned a value but never used                    @typescript-eslint/no-unused-vars
+  59:44  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  59:47  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  59:50  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  59:54  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  59:60  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  59:63  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  64:39  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  64:60  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+E:\Freelancer\Applications\PocketSurgeon\app\tooth-details\[slug].tsx
+  19:9  warning  'width' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Γ£û 12 problems (8 errors, 4 warnings)
+
