@@ -141,7 +141,7 @@ const teethData = {
       "Lower molar forceps (anatomical beaks for bifurcation)"
     ],
     motion: "Buccal Traction Movement",
-    videoUrl: "https://drive.google.com/file/d/1ooZL7dm3lSk2nfBVoDespW_z29Nhe7B5/view?usp=sharing"
+    videoUrl: "https://drive.google.com/file/d/1QZ0KjqW9J4i41SOIZl-f9tsyIF86ttwm/view?usp=sharing"
   }
 };
 
